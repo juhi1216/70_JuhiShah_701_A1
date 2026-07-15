@@ -1,0 +1,13 @@
+body {
+    background-color: lavender;
+    text-align: center;
+    font-family: Arial;
+}
+h1 {
+    color: purple;
+}
+button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+}

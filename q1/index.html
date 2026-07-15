@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NodeJS Assignment</title>
+</head>
+<body>
+    <h1>First Question Of NodeJS Assignment</h1>
+    <button onclick="getMessage()">Click Here</button>
+    <p id="result"></p>
+    <script>
+        function getMessage() {
+            fetch("/gethello")
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById("result").innerHTML = data;
+                });
+        }
+    </script>
+</body>
+</html>
